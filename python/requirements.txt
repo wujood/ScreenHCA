@@ -1,4 +1,4 @@
-requests>=2.20.0
+requests>=2.33.1
 PyYAML>=4.2b1
 scikit-learn
 matplotlib
